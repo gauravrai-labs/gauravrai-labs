@@ -1,69 +1,46 @@
-# Hi there, I'm Gaurav Rai 👋
+<div align="center">
+  
+  ## 🚀 About Me
+  
+  <div align="center">
+    <p>Hi there, I'm Gaurav Rai 👋
+    </br>
+    Welcome to my GitHub profile! I'm a <strong>Python Developer</strong>, <strong>Data Analyst</strong>, and <strong>AI Engineer</strong> passionate about building intelligent solutions that leverage cutting-edge AI technologies and data-driven insights. I specialize in developing robust Python applications, analyzing complex datasets, and architecting AI-powered solutions that solve real-world problems.
+    </p>
+  </div>
+  </br>
+  
+  ## 💼 Professional Focus
+  
+  <div align="center">
+    <p><strong>AI Engineering</strong>: Building generative AI applications and LLM-powered systems</p>
+    <p><strong>Data Analysis</strong>: Transforming raw data into actionable insights</p>
+    <p><strong>Backend Development</strong>: Creating scalable Python applications with Flask and Django</p>
+    <p><strong>Machine Learning</strong>: Implementing ML models for various use cases</p> 
+  </div>
+  </br>
+  
+  ## 🛠️ Tech Stack
+  
+  <div align="center">
+      <img src="https://skillicons.dev/icons?i=python,django,flask,sklearn,tensorflow,aws,fastapi,ai,pycharm,vscode" />
+    <br>
+      <img src="https://skillicons.dev/icons?i=linux,github,git,docker,anaconda,mongodb,postgres,vscode,mysql,html,css,js" />
+  </div>
+  </br>
+  
+## 📊 GitHub Stats:
 
-Welcome to my GitHub profile! I'm a **Python Developer**, **Data Analyst**, and **AI Engineer** passionate about building intelligent solutions that leverage cutting-edge AI technologies and data-driven insights.
+![](https://github-readme-stats.shion.dev/api?username=gauravrai-labs&theme=default&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=gauravrai-labs&theme=default&hide_border=false)<br/>
 
-## 🚀 About Me
+</br>
 
-I'm an AI enthusiast actively expanding my knowledge in artificial intelligence and its practical applications. I specialize in developing robust Python applications, analyzing complex datasets, and architecting AI-powered solutions that solve real-world problems.
-
-## 💼 Professional Focus
-
-- **AI Engineering**: Building generative AI applications and LLM-powered systems
-- **Data Analysis**: Transforming raw data into actionable insights
-- **Backend Development**: Creating scalable Python applications with Flask and Django
-- **Machine Learning**: Implementing ML models for various use cases
-
-## 🛠️ Tech Stack
-
-**Languages & Core:**
-- Python (primary)
-
-**Data & Analytics:**
-- Pandas
-- NumPy
-- SQL (joins, CTEs, window functions)
-- Statistical Analysis
-
-**AI & Machine Learning:**
-- LangChain
-- Ollama
-- Machine Learning frameworks and models
-- Generative AI
-
-**Web Frameworks:**
-- Flask
-- Django
-
-## 🔬 Featured Projects
-
-### [GenAIWithLangchain](https://github.com/gauravrai-labs/GenAIWithLangchain)
-Exploring the power of generative AI through LangChain implementations. This repository showcases practical patterns, prompt engineering techniques, and end-to-end AI application development.
-
-## 📚 What I'm Currently Exploring
-
-- Advanced LangChain architectures and chains
-- Generative AI patterns and best practices
-- Building production-ready AI applications
-- Scaling data analysis pipelines
-
-## 💡 My Approach
-
-I believe in writing clean, maintainable code and combining data-driven insights with AI capabilities to create solutions that make a real impact. I'm passionate about continuous learning and staying at the forefront of AI innovation.
-
-## 🎯 Goals
-
-- Deepen expertise in generative AI and large language models
-- Build AI applications that solve meaningful problems
-- Contribute to the open-source AI community
-
-## 🤝 Let's Connect
-
-I'm always excited to:
-- Collaborate on AI and data science projects
-- Discuss emerging AI technologies and trends
-- Share knowledge and learn from the community
-- Explore innovative applications of generative AI
-
----
+## 🤝 Let's Connect:
 
 **Feel free to explore my repositories, check out my projects, and reach out if you'd like to collaborate or discuss anything AI, data science, or Python development! 🚀**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/iamgauravrai) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/gaurav-rai) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:gaurav.rai36@gmail.com) 
+  ---
+  
+</div>
